@@ -1,0 +1,91 @@
+.chat-vertical-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  padding-bottom: 1rem;
+}
+
+.chat-vertical-card {
+  background: linear-gradient(145deg, rgba(30, 30, 45, 0.92), rgba(15, 15, 25, 0.85));
+  border-radius: 1.2rem;
+  padding: 1.5rem;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.chat-vertical-card:hover {
+  transform: translateY(-5px) scale(1.01);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65), 0 0 12px rgba(0, 200, 255, 0.3);
+}
+
+.chat-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.chat-card-header h4 {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: 0.3px;
+}
+
+.chat-meta {
+  font-size: 0.85rem;
+  color: #c0c0d6;
+  display: flex;
+  align-items: center;
+  margin-top: 0.3rem;
+}
+
+.chat-meta svg {
+  margin-right: 0.4rem;
+  color: #6fc3ff;
+}
+
+.chat-time {
+  font-size: 0.8rem;
+  color: #a0a0b8;
+  display: flex;
+  align-items: center;
+}
+
+.chat-time svg {
+  margin-right: 0.25rem;
+  color: #ffb84d;
+}
+
+.message-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.message-preview-square {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 0.9rem;
+  padding: 0.8rem;
+  color: #f0f0ff;
+  font-size: 0.78rem;
+  line-height: 1.3;
+  text-decoration: none;
+  height: 100px;
+  display: flex;
+  align-items: flex-start;
+  overflow: hidden;
+  box-shadow: inset 0 0 12px rgba(255, 255, 255, 0.05),
+              0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.message-preview-square:hover {
+  background: rgba(0, 200, 255, 0.15);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: inset 0 0 14px rgba(0, 200, 255, 0.2),
+              0 6px 15px rgba(0, 0, 0, 0.4);
+}

@@ -1,0 +1,72 @@
+/* theme.css
+   Global variables and base resets for the dark-green theme.
+   Import once at app entry (index.js).
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+  /* dark green palette */
+  --green-900: #04120b;
+  --green-800: #072114;
+  --green-700: #10402b;
+  --green-600: #1a6a43;
+  --green-500: #2da765;
+  --green-400: #56cc8f;
+  --green-300: #9ae5b9;
+
+  --bg: #03120c;
+  --panel: #0b2416;
+  --glass: rgba(255,255,255,0.02);
+  --border: rgba(255,255,255,0.04);
+  --soft-border: rgba(255,255,255,0.02);
+  --shadow: 0 12px 40px rgba(2,8,6,0.6);
+
+  --text: #e8f7ee;
+  --muted: #9abf9f;
+  --danger: #ff6b8a;
+
+  --radius-lg: 14px;
+  --radius: 10px;
+  --radius-sm: 6px;
+
+  --gap: 1rem;
+  --transition: 220ms cubic-bezier(.2,.9,.3,1);
+  --max-width: 1220px;
+}
+
+/* Base reset */
+* { box-sizing: border-box; }
+html,body,#root { height:100%; }
+html { -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+body{
+  margin:0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:
+    radial-gradient(700px 400px at 8% 12%, rgba(45,167,101,0.02), transparent),
+    radial-gradient(500px 260px at 92% 88%, rgba(45,167,101,0.01), transparent),
+    var(--bg);
+  color:var(--text);
+  font-size:16px;
+  line-height:1.45;
+  min-height:100vh;
+}
+
+/* global container helper */
+.container {
+  width:100%;
+  max-width: var(--max-width);
+  margin:0 auto;
+  padding: 0 20px;
+}
+
+/* accessible focus */
+:focus { outline: none; }
+button:focus, a:focus, input:focus, textarea:focus {
+  box-shadow: 0 0 0 6px rgba(45,167,101,0.08);
+  border-color: var(--green-400);
+}
+
+/* subtle scrollbar */
+::-webkit-scrollbar { width:10px; height:10px; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.03); border-radius:20px; border:2px solid transparent; }
